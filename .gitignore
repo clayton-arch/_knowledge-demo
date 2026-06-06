@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Obsidian vault config (this directory is an Obsidian vault)
+.obsidian/
+.obsidian/workspace.json
+
+# Local Claude settings (keep .claude/skills/ committed — do NOT ignore it)
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+secrets.json
