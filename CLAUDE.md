@@ -16,6 +16,9 @@ clean, cross-linked wiki pages under `wiki/`, and any generated deliverables go 
   - `wiki/concepts/` — Pages about ideas, topics, and concepts.
   - `wiki/log.md` — Narrative log of ingest activity over time.
 - `outputs/` — Generated deliverables (reports, exports, summaries).
+- `clients/` — One subfolder per client, each holding records for that engagement.
+  - `clients/<client-name>/overview.md` — Client overview: what they do, current
+    status, key contacts, and active projects.
 
 ## Rules
 
